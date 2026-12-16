@@ -1,0 +1,9 @@
+services:
+  api:
+    build: .
+    environment:
+      LLM_PROVIDER: ${LLM_PROVIDER:-local}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      DATABASE_PATH: /app/data/marketmind.db
+    ports:
+      - "127.0.0.1:8000:8000"
